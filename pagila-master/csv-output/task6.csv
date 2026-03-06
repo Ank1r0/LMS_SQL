@@ -1,0 +1,598 @@
+city,Active customers,Inactive customers,Overral amount
+London,2,0,2
+Aurora,2,0,2
+Siegen,1,0,1
+Klerksdorp,1,0,1
+Udaipur,1,0,1
+Balurghat,1,0,1
+Pak Kret,1,0,1
+Kitwe,1,0,1
+Bergamo,1,0,1
+guas Lindas de Gois,1,0,1
+Mysore,1,0,1
+Tonghae,1,0,1
+Uluberia,0,1,1
+Korolev,1,0,1
+Quilmes,1,0,1
+Phnom Penh,1,0,1
+Gandhinagar,1,0,1
+Livorno,1,0,1
+Lancaster,1,0,1
+Surakarta,1,0,1
+Ambattur,1,0,1
+Kisumu,1,0,1
+Elista,1,0,1
+Pune,1,0,1
+Uruapan,1,0,1
+Shivapuri,1,0,1
+Tarsus,1,0,1
+Kuching,1,0,1
+Oyo,1,0,1
+Funafuti,1,0,1
+Kingstown,1,0,1
+Kanchrapara,1,0,1
+Suihua,1,0,1
+Guaruj,1,0,1
+Escobar,1,0,1
+Cianjur,1,0,1
+Coatzacoalcos,0,1,1
+Cheju,1,0,1
+Atlixco,1,0,1
+Kamarhati,1,0,1
+Avellaneda,1,0,1
+Yinchuan,1,0,1
+Citrus Heights,1,0,1
+Xiangfan,0,1,1
+Sagamihara,1,0,1
+Greensboro,1,0,1
+Myingyan,1,0,1
+Bat Yam,0,1,1
+Allende,1,0,1
+Erlangen,1,0,1
+Sumy,1,0,1
+Sunnyvale,1,0,1
+Jinzhou,1,0,1
+Naju,1,0,1
+Matsue,1,0,1
+Zhoushan,1,0,1
+Kilis,1,0,1
+Lubumbashi,1,0,1
+Nha Trang,1,0,1
+Linz,1,0,1
+Brescia,1,0,1
+Banjul,1,0,1
+Apeldoorn,1,0,1
+Lima,1,0,1
+Acua,1,0,1
+Gijn,1,0,1
+Buenaventura,1,0,1
+Serpuhov,1,0,1
+Hanoi,1,0,1
+Akishima,1,0,1
+Ashgabat,1,0,1
+Addis Abeba,1,0,1
+Chandrapur,1,0,1
+Salinas,1,0,1
+Botosani,1,0,1
+Ilorin,1,0,1
+Patiala,1,0,1
+Iligan,1,0,1
+Jining,1,0,1
+Fuzhou,1,0,1
+NDjamna,1,0,1
+Zaria,1,0,1
+Kurgan,1,0,1
+Balikesir,1,0,1
+Belm,1,0,1
+Jaipur,1,0,1
+Szkesfehrvr,0,1,1
+Molodetno,1,0,1
+Tanauan,1,0,1
+Najafabad,0,1,1
+al-Hawiya,1,0,1
+Ozamis,1,0,1
+Santa Rosa,1,0,1
+Sogamoso,1,0,1
+Portoviejo,1,0,1
+Abha,1,0,1
+Novi Sad,1,0,1
+Jos Azueta,1,0,1
+Bhimavaram,1,0,1
+Crdoba,1,0,1
+Tokat,1,0,1
+Ezhou,1,0,1
+Mosul,1,0,1
+Zapopan,1,0,1
+Denizli,1,0,1
+Effon-Alaiye,1,0,1
+Po,1,0,1
+Tete,1,0,1
+Rancagua,1,0,1
+Nagareyama,1,0,1
+Inegl,1,0,1
+Ondo,1,0,1
+Athenai,1,0,1
+Nam Dinh,1,0,1
+Zeleznogorsk,1,0,1
+Haining,1,0,1
+Etawah,1,0,1
+Tuguegarao,1,0,1
+San Lorenzo,1,0,1
+Ife,1,0,1
+Graz,1,0,1
+Baiyin,1,0,1
+Sucre,1,0,1
+Garden Grove,1,0,1
+Gingoog,1,0,1
+Trshavn,1,0,1
+Allappuzha (Alleppey),1,0,1
+Tarlac,1,0,1
+Chapra,1,0,1
+Dongying,1,0,1
+Antofagasta,1,0,1
+Dhaka,1,0,1
+Valle de Santiago,1,0,1
+Usak,1,0,1
+Southport,1,0,1
+Batman,1,0,1
+Iwatsuki,1,0,1
+So Bernardo do Campo,1,0,1
+Lapu-Lapu,1,0,1
+Izumisano,1,0,1
+Sirjan,1,0,1
+Uttarpara-Kotrung,1,0,1
+Lilongwe,1,0,1
+Bamenda,1,0,1
+Onomichi,1,0,1
+s-Hertogenbosch,1,0,1
+Kamjanets-Podilskyi,1,0,1
+Monclova,1,0,1
+Olomouc,1,0,1
+Skikda,1,0,1
+San Felipe de Puerto Plata,1,0,1
+Pereira,1,0,1
+Boa Vista,1,0,1
+Florencia,1,0,1
+Hagonoy,1,0,1
+Koriyama,1,0,1
+Tabora,1,0,1
+Cape Coral,1,0,1
+Shimoga,1,0,1
+Benin City,1,0,1
+Omdurman,1,0,1
+Maikop,1,0,1
+Okara,1,0,1
+Chisinau,1,0,1
+Probolinggo,1,0,1
+Bydgoszcz,1,0,1
+Changhwa,1,0,1
+Pjatigorsk,1,0,1
+Batna,1,0,1
+York,1,0,1
+Coquimbo,1,0,1
+Urawa,1,0,1
+Tambaram,1,0,1
+Vicente Lpez,1,0,1
+Masqat,1,0,1
+Akron,1,0,1
+Bag,1,0,1
+Witten,1,0,1
+Patras,1,0,1
+El Alto,1,0,1
+Sungai Petani,1,0,1
+Kowloon and New Kowloon,1,0,1
+Hunuco,1,0,1
+Ahmadnagar,1,0,1
+Purwakarta,1,0,1
+Toulon,1,0,1
+Vancouver,1,0,1
+Udine,1,0,1
+Varanasi (Benares),1,0,1
+Tegal,1,0,1
+Santa F,1,0,1
+Boksburg,1,0,1
+Zalantun,1,0,1
+Bucuresti,1,0,1
+Ktahya,0,1,1
+Kamyin,0,1,1
+Uijongbu,1,0,1
+Talavera,1,0,1
+Fukuyama,1,0,1
+Liaocheng,1,0,1
+Plock,1,0,1
+Araatuba,1,0,1
+Alvorada,1,0,1
+La Paz,1,0,1
+Tama,1,0,1
+Abu Dhabi,1,0,1
+Mandi Bahauddin,1,0,1
+Junan,1,0,1
+Parbhani,1,0,1
+Kalisz,1,0,1
+Ourense (Orense),1,0,1
+Ezeiza,1,0,1
+Basel,1,0,1
+Ede,1,0,1
+Lausanne,1,0,1
+Hsichuh,1,0,1
+Bhilwara,1,0,1
+Ashdod,1,0,1
+Davao,1,0,1
+Purnea (Purnia),1,0,1
+Joliet,1,0,1
+Hiroshima,1,0,1
+Benguela,1,0,1
+Pingxiang,0,1,1
+Bratislava,1,0,1
+Mannheim,1,0,1
+Oulu,1,0,1
+Sal,1,0,1
+Smolensk,1,0,1
+Merlo,1,0,1
+Usolje-Sibirskoje,1,0,1
+Dhule (Dhulia),1,0,1
+Tongliao,1,0,1
+Atinsk,1,0,1
+Fengshan,1,0,1
+Zhezqazghan,1,0,1
+Shenzhen,1,0,1
+Tanshui,1,0,1
+Pachuca de Soto,1,0,1
+Kuwana,1,0,1
+Tandil,1,0,1
+Satna,1,0,1
+Faaa,1,0,1
+Stara Zagora,1,0,1
+Korla,1,0,1
+La Romana,1,0,1
+Southampton,1,0,1
+Shaoguan,1,0,1
+Ciomas,1,0,1
+Luzinia,1,0,1
+Kurashiki,1,0,1
+Monywa,1,0,1
+Sokoto,1,0,1
+Compton,1,0,1
+Haiphong,1,0,1
+Namibe,1,0,1
+Sasebo,1,0,1
+Callao,1,0,1
+Shubra al-Khayma,1,0,1
+Niznekamsk,1,0,1
+Ogbomosho,1,0,1
+Yingkou,1,0,1
+Augusta-Richmond County,1,0,1
+Baicheng,1,0,1
+Hodeida,1,0,1
+Saarbrcken,1,0,1
+Isesaki,1,0,1
+Yerevan,1,0,1
+Vitria de Santo Anto,1,0,1
+Arecibo,1,0,1
+Bandar Seri Begawan,1,0,1
+Madiun,1,0,1
+Miraj,1,0,1
+Konotop,1,0,1
+Juazeiro do Norte,1,0,1
+Kanazawa,1,0,1
+Qomsheh,1,0,1
+Datong,1,0,1
+Nagaon,1,0,1
+Saint-Denis,1,0,1
+Daxian,0,1,1
+Zanzibar,1,0,1
+al-Ayn,1,0,1
+Simferopol,1,0,1
+Laohekou,1,0,1
+Ponce,1,0,1
+Rae Bareli,1,0,1
+Southend-on-Sea,0,1,1
+El Fuerte,1,0,1
+Jamalpur,1,0,1
+Lungtan,1,0,1
+Pemalang,1,0,1
+Shimonoseki,1,0,1
+Kamakura,1,0,1
+Meixian,1,0,1
+Arlington,1,0,1
+Qinhuangdao,1,0,1
+Tychy,1,0,1
+Katihar,1,0,1
+Grand Prairie,1,0,1
+Omiya,1,0,1
+Ibirit,1,0,1
+Cuautla,1,0,1
+Amersfoort,1,0,1
+Kirovo-Tepetsk,1,0,1
+Rockford,1,0,1
+So Leopoldo,1,0,1
+Osmaniye,1,0,1
+Naala-Porto,1,0,1
+Chungho,1,0,1
+Ueda,1,0,1
+Lublin,1,0,1
+Otsu,1,0,1
+Rajkot,1,0,1
+Rio Claro,1,0,1
+Newcastle,1,0,1
+Roanoke,1,0,1
+Sanya,1,0,1
+Soshanguve,1,0,1
+Leshan,1,0,1
+Firozabad,1,0,1
+Brest,1,0,1
+Mukateve,1,0,1
+Torren,1,0,1
+Ruse,1,0,1
+Gaziantep,1,0,1
+Rustenburg,1,0,1
+Jastrzebie-Zdrj,1,0,1
+Karnal,1,0,1
+Halisahar,1,0,1
+Dallas,1,0,1
+South Hill,1,0,1
+Sharja,1,0,1
+San Miguel de Tucumn,1,0,1
+Sivas,1,0,1
+Iwakuni,1,0,1
+Stockport,1,0,1
+Siliguri (Shiliguri),1,0,1
+Dundee,1,0,1
+Loja,1,0,1
+Wroclaw,0,1,1
+Bhavnagar,1,0,1
+Carmen,1,0,1
+Sumqayit,1,0,1
+Kragujevac,1,0,1
+Jhansi,1,0,1
+Citt del Vaticano,1,0,1
+Bradford,1,0,1
+Pyongyang,1,0,1
+Guadalajara,1,0,1
+Santo Andr,1,0,1
+Valencia,1,0,1
+Jinchang,1,0,1
+Maring,1,0,1
+Tangail,1,0,1
+Halifax,1,0,1
+Laiwu,1,0,1
+al-Qadarif,1,0,1
+Huaian,1,0,1
+Iwaki,1,0,1
+Baku,1,0,1
+Salzburg,1,0,1
+Lengshuijiang,1,0,1
+Birgunj,1,0,1
+Baybay,1,0,1
+Johannesburg,1,0,1
+Shanwei,1,0,1
+Kabul,1,0,1
+Hino,1,0,1
+Cavite,1,0,1
+Adana,1,0,1
+Fontana,1,0,1
+Santa Brbara dOeste,1,0,1
+Papeete,1,0,1
+Teboksary,1,0,1
+Rampur,1,0,1
+Mwanza,1,0,1
+Kumbakonam,0,1,1
+Tsaotun,1,0,1
+Gatineau,1,0,1
+Valle de la Pascua,1,0,1
+Le Mans,1,0,1
+Malm,1,0,1
+Nantou,1,0,1
+Liepaja,1,0,1
+Cayenne,1,0,1
+Pavlodar,1,0,1
+Shikarpur,1,0,1
+Salala,1,0,1
+Tieli,1,0,1
+Salamanca,1,0,1
+Jalib al-Shuyukh,1,0,1
+Brindisi,1,0,1
+Braslia,1,0,1
+Ocumare del Tuy,1,0,1
+Kaduna,1,0,1
+Moscow,1,0,1
+Arak,1,0,1
+Shahr-e Kord,1,0,1
+Mardan,1,0,1
+Kakamigahara,1,0,1
+al-Manama,1,0,1
+Xinxiang,1,0,1
+Changzhou,1,0,1
+Springs,1,0,1
+El Monte,1,0,1
+Czestochowa,1,0,1
+Pudukkottai,1,0,1
+Haldia,1,0,1
+Hami,1,0,1
+Nyeri,1,0,1
+Novoterkassk,1,0,1
+Saint Louis,1,0,1
+Mogiljov,1,0,1
+Ziguinchor,1,0,1
+Jodhpur,1,0,1
+Mexicali,1,0,1
+Yuzhou,1,0,1
+Oshawa,1,0,1
+Jaffna,1,0,1
+Lhokseumawe,1,0,1
+Aden,1,0,1
+Sullana,1,0,1
+Kaliningrad,1,0,1
+Okinawa,1,0,1
+Bijapur,1,0,1
+Warren,1,0,1
+Enshi,1,0,1
+Rizhao,1,0,1
+Jurez,1,0,1
+Almirante Brown,1,0,1
+Mahajanga,1,0,1
+A Corua (La Corua),1,0,1
+Bhopal,1,0,1
+Celaya,1,0,1
+Taguig,1,0,1
+Garland,1,0,1
+Cuauhtmoc,1,0,1
+Higashiosaka,1,0,1
+Adoni,1,0,1
+Yaound,1,0,1
+Sanaa,1,0,1
+Munger (Monghyr),1,0,1
+Berhampore (Baharampur),1,0,1
+Nukualofa,1,0,1
+Beni-Mellal,1,0,1
+Kimberley,1,0,1
+Sambhal,1,0,1
+Binzhou,1,0,1
+Donostia-San Sebastin,1,0,1
+Pangkal Pinang,1,0,1
+Syrakusa,1,0,1
+Esfahan,1,0,1
+Cuman,1,0,1
+Tabriz,1,0,1
+Manchester,1,0,1
+Yamuna Nagar,1,0,1
+Owo,1,0,1
+Matamoros,1,0,1
+Jedda,1,0,1
+San Felipe del Progreso,1,0,1
+Kansas City,1,0,1
+Mandaluyong,1,0,1
+Mit Ghamr,1,0,1
+Mwene-Ditu,1,0,1
+Chiayi,1,0,1
+Battambang,1,0,1
+Sultanbeyli,1,0,1
+Jelets,1,0,1
+Pathankot,1,0,1
+Chatsworth,1,0,1
+Vaduz,1,0,1
+Tsuyama,1,0,1
+Taizz,1,0,1
+Kimchon,1,0,1
+La Plata,1,0,1
+Yangor,1,0,1
+Bellevue,1,0,1
+Vila Velha,1,0,1
+Coacalco de Berriozbal,1,0,1
+San Juan Bautista Tuxtepec,1,0,1
+Cabuyao,1,0,1
+Hamilton,1,0,1
+Sorocaba,1,0,1
+Tanza,1,0,1
+Jaroslavl,1,0,1
+Yuncheng,1,0,1
+Bislig,1,0,1
+Ciparay,1,0,1
+Kursk,1,0,1
+Lincoln,1,0,1
+Okayama,1,0,1
+Dos Quebradas,1,0,1
+Sincelejo,1,0,1
+Miyakonojo,1,0,1
+Hidalgo,1,0,1
+Nakhon Sawan,1,0,1
+Pontianak,1,0,1
+Bilbays,1,0,1
+Anpolis,1,0,1
+Valparai,1,0,1
+Tianjin,1,0,1
+Bern,1,0,1
+Syktyvkar,1,0,1
+Xiangtan,1,0,1
+Bhusawal,1,0,1
+Jakarta,1,0,1
+Cuernavaca,1,0,1
+Halle/Saale,1,0,1
+Alessandria,1,0,1
+Huejutla de Reyes,1,0,1
+Asuncin,1,0,1
+Aparecida de Goinia,1,0,1
+Ljubertsy,1,0,1
+Peoria,1,0,1
+Yantai,1,0,1
+Nador,1,0,1
+Songkhla,1,0,1
+Tabuk,1,0,1
+Weifang,1,0,1
+Ivanovo,1,0,1
+Blumenau,1,0,1
+Memphis,1,0,1
+Bchar,1,0,1
+Vinh,1,0,1
+Tafuna,1,0,1
+Baha Blanca,1,0,1
+Palghat (Palakkad),1,0,1
+Idfu,1,0,1
+Fuyu,1,0,1
+Touliu,1,0,1
+Laredo,1,0,1
+Huixquilucan,1,0,1
+Dadu,1,0,1
+Kolpino,1,0,1
+Eskisehir,1,0,1
+Ipoh,1,0,1
+Nabereznyje Telny,1,0,1
+Ashqelon,1,0,1
+Imus,1,0,1
+Nanyang,1,0,1
+Richmond Hill,1,0,1
+Caracas,1,0,1
+Emmen,1,0,1
+Zaoyang,1,0,1
+Santiago de los Caballeros,1,0,1
+Tel Aviv-Jaffa,1,0,1
+Sterling Heights,1,0,1
+Kermanshah,1,0,1
+Charlotte Amalie,0,1,1
+Santiago de Compostela,1,0,1
+al-Qatif,1,0,1
+Hohhot,1,0,1
+Bayugan,1,0,1
+Clarksville,1,0,1
+Maracabo,1,0,1
+Vijayawada,1,0,1
+ostka,1,0,1
+Nuuk,1,0,1
+Sousse,1,0,1
+Toulouse,1,0,1
+Nezahualcyotl,1,0,1
+Emeishan,1,0,1
+Poos de Caldas,1,0,1
+Lipetsk,1,0,1
+Cam Ranh,1,0,1
+Goinia,1,0,1
+Dzerzinsk,1,0,1
+Dayton,1,0,1
+Juiz de Fora,1,0,1
+Daugavpils,1,0,1
+Qalyub,1,0,1
+Hoshiarpur,1,0,1
+Amroha,0,1,1
+Paarl,1,0,1
+Gulbarga,1,0,1
+Ranchi,1,0,1
+Angra dos Reis,1,0,1
+Deba Habe,1,0,1
+Ciudad del Este,1,0,1
+Brockton,1,0,1
+Ikerre,1,0,1
+Vilnius,1,0,1
+Robamba,1,0,1
+Balaiha,1,0,1
+Hubli-Dharwad,1,0,1
+Xintai,1,0,1
+Tartu,1,0,1
+Tiefa,1,0,1
+Sawhaj,1,0,1
+San Bernardino,1,0,1
+Beira,1,0,1
+Tallahassee,1,0,1
+Barcelona,1,0,1
+Gorontalo,1,0,1
+Duisburg,1,0,1
+Botshabelo,1,0,1
